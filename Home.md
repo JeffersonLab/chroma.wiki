@@ -5,5 +5,5 @@ The Chroma package supports data-parallel programming constructs for lattice fie
 ### Source code
 Chroma source code is available via github [here](https://github.com/JeffersonLab/chroma). Some of the common branches are:
 
-The [master](https://github.com/JeffersonLab/chroma/tree/master) is the canonical stable branch
-The [devel](https://github.com/JeffersonLab/chroma/tree/devel) branch is the branch with the proposed changes for the next version
+* The [master](https://github.com/JeffersonLab/chroma/tree/master) is the canonical stable branch
+* The [devel](https://github.com/JeffersonLab/chroma/tree/devel) branch is the branch with the proposed changes for the next version
