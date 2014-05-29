@@ -1,10 +1,10 @@
-### The HackLatt 2012 Lectures
+# The HackLatt 2012 Lectures
 
-## Introduction
+### Introduction
 
 Welcome to the Chroma tutorial of the 2012 Strong Net Summer School (HackLatt 12)
 
-## The Chroma presentations
+### The Chroma presentations
 
 The presentations can be found here:
 
