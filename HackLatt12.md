@@ -8,6 +8,8 @@ Welcome to the Chroma tutorial of the 2012 Strong Net Summer School (HackLatt 12
 
 The presentations can be found here:
 
+
+
 * An Introductory Lecture including detailing numerical Lattice QCD ideas and relating them to parallel computing ([PDF](./HackLatt12/Introduction.pdf))
 * A lecture about QDP++ (PDF)
 * A lecture about Chroma (PDF)
