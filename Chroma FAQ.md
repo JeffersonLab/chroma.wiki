@@ -540,60 +540,11 @@ when using _git pull_ it will not try to merge the _origin/master_
 branch onto your _master_ branch. The differences will
 appear in terms of changed (but not yet committed) files (modified/added)
 when you check_
-<blockquote>_
-git status
-_</blockquote>
-<p>you can of course also inspect these with any good local repository 
+
+> git status
+
+you can of course also inspect these with any good local repository 
 browsing tool such as _gitweb_. If you don't want to merge 
-these changes, you can blow them away with</p>
-<blockquote>_
-git reset --hard
-_</blockquote>
+these changes, you can blow them away with
 
-          </tr>
-
-        </tbody>
-      </table>
-
-      </td>
-
-    </tr>
-
-  </tbody>
-</table>
-
-<!-- begin footer table -->
-<table width="100%">
-
-  <tbody>
-
-    <tr>
-
-      <td>
-      <table border="0" cellpadding="15" cellspacing="0" width="100%">
-
-        <tbody>
-
-          <tr>
-
-            <td align="left"><font size="1"><a href="mailto:webmaster@usqcd.org">webmaster@usqcd.org</a>
-            </font></td>
-
-            <td align="right"><br>
-
-            </td>
-
-          </tr>
-
-        </tbody>
-      </table>
-
-      </td>
-
-    </tr>
-
-  </tbody>
-</table>
-
-</body>
-</html>
+> git reset --hard
