@@ -10,3 +10,10 @@ A2: Typically you can clone software module module with the command:
 
 This should create a working directory called project in your current directory. This project directory contains a fully fledged clone of the directory on the github.com server, with all the history etc. 
 
+## How do I check out the devel branch of chroma?
+
+A3: You should clone the repository as normal:
+
+``git clone --recursive git@github.com:JeffersonLab/chroma.git
+cd chroma``
+
