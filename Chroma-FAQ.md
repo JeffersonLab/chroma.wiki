@@ -14,6 +14,6 @@ This should create a working directory called project in your current directory.
 
 A3: You should clone the repository as normal:
 
-``git clone --recursive git@github.com:JeffersonLab/chroma.git
-cd chroma``
+``git clone --recursive git@github.com:JeffersonLab/chroma.git``
+``cd chroma``
 
