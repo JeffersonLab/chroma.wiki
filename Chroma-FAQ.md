@@ -1,8 +1,8 @@
-# Is GIT installed on the QCD Interactive Nodes?
+## Is GIT installed on the QCD Interactive Nodes?
 
 A1: Yes. It is in /usr/bin/git on both qcd12kmi and qcdgpu. Be aware that other versions may exist.
 
-# How Do I clone the master version of the repository?
+## How Do I clone the master version of the repository?
 
 A2: Typically you can clone software module module with the command:
 
