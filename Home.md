@@ -7,3 +7,7 @@ Chroma source code is available via github [here](https://github.com/JeffersonLa
 
 * The [master](https://github.com/JeffersonLab/chroma/tree/master) is the canonical stable branch
 * The [devel](https://github.com/JeffersonLab/chroma/tree/devel) branch is the branch with the proposed changes for the next version
+
+## Commonly asked questions about using git and chroma
+
+[Here](https://github.com/JeffersonLab/chroma/wiki/Chroma-FAQ)
