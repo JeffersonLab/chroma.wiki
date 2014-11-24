@@ -1,8 +1,12 @@
 ### Quick links
 
+[Chroma web-page](http://jeffersonlab.github.io/chroma/)
+
 [USQCD Software home](http://usqcd-software.github.io)
 
-[Chroma web-page](http://jeffersonlab.github.io/chroma/)
+### Chroma FAQ
+
+
 
 ### Chroma Tutorials through the ages
 
