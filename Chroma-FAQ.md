@@ -19,11 +19,7 @@ A3: You should clone the repository as normal:
 
 The development branch is called _remotes/origin/devel_
 
-
-
-
-	    <p>
-	      To switch to this branch, the best way is to create a local branch
+To switch to this branch, the best way is to create a local branch
 	      which <em>tracks</em> this development branch. You can do this with the command:</p>
 	    <blockquote>
 	      <tt>
