@@ -353,7 +353,7 @@ its submodule. To pick up the changes in the parent, we have to go to the parent
 project and do a _git add_ and a _git commit_ on the _subdirectory
 of the submodule_
 
-Example: Changing the _cpp_wilson_dslash_ submodule in chroma
+# Example: Changing the _cpp_wilson_dslash_ submodule in chroma
 
 We start off in the top _chroma_ directory. We go to the submodule:
 
@@ -416,7 +416,9 @@ like <a href="http://progit.org/">ProGit</a>
 A14: No! Please don't do this. You'll shoot yourself in the foot. The command _git init_
 prepares a non-git directory for usa as a git repository. When you clone from _git.jlab.org_
 the cloning process automatically includes an invocation of _git init_ as part of the cloning 
-process. Loosely speaking _git clone URL_ is a compound of _git init ; git remote add origin URL ; git pull origin master_. So in other words _git init_ has already been doen for you by the _clone_ and a second invocation reinitialize the already initialized git repository. <b>Simply: don't do it. The _git clone_ takes care of it</b>.
+process. Loosely speaking _git clone URL_ is a compound of _git init ; git remote add origin URL ; git pull origin master_. 
+So in other words _git init_ has already been doen for you by the _clone_ and a second invocation reinitialize the already 
+initialized git repository. Simply: don't do it. The _git clone_ takes care of it.
 
 Do use _git init_ if you are starting a brand new project in a directory where there is not
 a git repository in existence.
@@ -436,7 +438,6 @@ and type _git status_ you should get back something like:
     git status
     On branch master
     Your branch is ahead of 'origin/master' by 1 commit.
->
     nothing to commit (working directory clean)
 
 so you know you've advaced by one commit since your
@@ -474,7 +475,7 @@ It is worth noting, that _git log_ is very versatile
 and can produce many interesting output formats. See <a href="http://progit.org/book/ch2-3.html">
 the appropriate chapter of ProGit</a> for details.
 
-. Using _gitk_
+## Using _gitk_
 
 Also, there are many _git browsers_ that let you look at the
 _git repository and its history_. One such viewer is 
@@ -501,15 +502,15 @@ First and foremost find the commit id of when you last pulled:
 
 (if you are working in the master branch). You'll get something like this:
 
->
+
     commit 2d9c6d05d999006a178b6d0f9a52fab6ab40cb30
     Author: ...
     Date: Wed Nov 25 13:26:50 2009 -0500
->
-       added pt colorvec
->
 
-. Using _gitweb_
+       added pt colorvec
+
+
+## Using _gitweb_
 
 You can now see what has changed in the remote branch since this
 date/log message combination by looking online
@@ -524,7 +525,7 @@ The <a href="http://git.jlab.org/cgi-bin/gitweb/gitweb.cgi">gitweb interface
 </a> is generally useful for browsing the history of the repository on the
 _git.jlab.org_ server.
 
-. Using git fetch
+## Using git fetch
 
 An alternative method is to use the
 
