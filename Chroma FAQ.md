@@ -11,8 +11,8 @@ the directory on the github.com server, with all the history etc.
 Chroma is built over QDP++, and also QMP for builds targeted to run
 over some parallel architecture, such as MPI. So, you will also want
 
-> git clone --recursive git@github.com:usqcd-software/qdpxx.git
-> git clone --recursive git@github.com:usqcd-software/qmp.git
+    git clone --recursive git@github.com:usqcd-software/qdpxx.git
+    git clone --recursive git@github.com:usqcd-software/qmp.git
 
 The documentation for QDP is 
 
