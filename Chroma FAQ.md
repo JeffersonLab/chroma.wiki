@@ -213,7 +213,7 @@ detailing the changes made. The owners can then accept merge them into
 the repo. Instructions for _fork/pull_ are under the github page
 
 
-. Q8: What is a bare repository? What repository is not bare? Can I make a bare repository out of a not-bare repository?
+## Q8: What is a bare repository? What repository is not bare? Can I make a bare repository out of a not-bare repository?
 
 A-8: A bare repository is the part of your repository that lives in the _.git_ subdirectory of your not-bare repository. Or to put it another way, when you have a repository with a working directory, the repository is really just the _.git_ subdirectory, and the rest of the files are loosely speaking the result of a _git checkout_. Put yet another way, a bare repository is a repository without its working directory and files around it.
 
