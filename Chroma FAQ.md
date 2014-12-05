@@ -42,8 +42,8 @@ branch. You can check this by typing
 
 And _git_ should respond with:
 
->* devel
-    master
+    * devel
+      master
 
 to indicate you are now on the _devel_ branch.
 
