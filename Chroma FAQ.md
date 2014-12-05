@@ -8,7 +8,15 @@ A2: Typically you can clone software module module with the command:
 
 > git clone --recursive git@github.com:JeffersonLab/chroma.git
 
-This should create a working directory called project in your current directory. This project directory contains a fully fledged clone of the directory on the github.com server, with all the history etc. 
+This should create a working directory called project in your current
+directory. This project directory contains a fully fledged clone of
+the directory on the github.com server, with all the history etc.
+
+Chroma is built over QDP++, and also QMP for builds targeted to run
+over some parallel architecture, such as MPI. So, you will also want
+
+> git clone --recursive git@github.com:usqcd-software/qdpxx.git
+> git clone --recursive git@github.com:usqcd-software/qmp.git
 
 ## How do I check out the devel branch of chroma?
 
