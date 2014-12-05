@@ -278,9 +278,9 @@ this happens when pushing onto _git.jlab.org_ and you have
 already set up access, and things ought to otherwise be working,
 please contact _bjoo AT jlab.org_
 
-. Q10: Help! My merge failed. What do I do now?
+## Q10: Help! My merge failed. What do I do now?
 
-A 10: A merge may fail due to conflicts. These need to be resolved You will be able to find conflicts in files surrounded by chevrons ( &lt;&lt&lt;&lt;&lt;
+A10: A merge may fail due to conflicts. These need to be resolved You will be able to find conflicts in files surrounded by chevrons ( &lt;&lt&lt;&lt;&lt;
 and &gt;&gt;&gt;&gt;&gt; symbols) like in CVS, SVN etc. Simply keep the correct
 branch of code. Once you've done editing the files you'll need to do a 
 
@@ -305,7 +305,7 @@ merge you should be able to do that with the command
 which should blow away the staging area and all the conflicting files. At this
 point you can try again...
 
-. Q11: What are submodules? Why Submodules?
+## Q11: What are submodules? Why Submodules?
 
 A11: Submodules are evil things. In this case, they are basically other git projects
 that need to be pasted into the source code of the current project, for the current project
@@ -333,7 +333,7 @@ them thus making this _a build system issue_. Until we settle on a build
 system that makes this easy and comfortable for both the developers and the users alike
 we probably will stick with the existing setup. 
 
-. Q12: I need to change one of the submodules. How do I do that?
+## Q12: I need to change one of the submodules. How do I do that?
 
 A12: Submodules managed by git are so called 'headless' repos. No one version
 is checked out. It is not really expected that you should change them.
@@ -353,7 +353,7 @@ its submodule. To pick up the changes in the parent, we have to go to the parent
 project and do a _git add_ and a _git commit_ on the _subdirectory
 of the submodule_
 
-. Example: Changing the _cpp_wilson_dslash_ submodule in chroma
+Example: Changing the _cpp_wilson_dslash_ submodule in chroma
 
 We start off in the top _chroma_ directory. We go to the submodule:
 
@@ -405,13 +405,13 @@ Now if we type _git submodule status_ we get:
 and we see that the "+" sign is gone. At this point, if we are committers, we can do a _git push_
 and push the changes up to the repo.
 
-. Q13: Where can I find out more about Git?
+## Q13: Where can I find out more about Git?
 
 A13: Check out the <a href="http://git-scm.com">Git home page</a> and the references in their
 <a href="http://git-scm.com/documentation">documentation, including their online books</a>
 like <a href="http://progit.org/">ProGit</a>
 
-. Q14: Do I need to _git init_ to start working in a cloned repository??
+## Q14: Do I need to _git init_ to start working in a cloned repository??
 
 A14: No! Please don't do this. You'll shoot yourself in the foot. The command _git init_
 prepares a non-git directory for usa as a git repository. When you clone from _git.jlab.org_
@@ -421,7 +421,7 @@ process. Loosely speaking _git clone URL_ is a compound of _git init ; git remot
 Do use _git init_ if you are starting a brand new project in a directory where there is not
 a git repository in existence.
 
-. Q15: How do I find out what has changed in my repo since I've cloned it?
+## Q15: How do I find out what has changed in my repo since I've cloned it?
 
 A15: There are various ways of inspecting your history. You can always type
 
@@ -485,7 +485,7 @@ called _gitk_ and it comes as part of git. To run it, type
 in your working directory.
 
 
-. Q16: How do I find out what has changed in a remote repo since I've cloned it?
+## Q16: How do I find out what has changed in a remote repo since I've cloned it?
 
 A16: A really good tool for browsing the history of the repositories
 on _git.jlab.org_ is the <a href="http://git.jlab.org/cgi-bin/gitweb/gitweb.cgi">the gitweb</a> interface. You can find out about changes, both
