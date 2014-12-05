@@ -352,7 +352,7 @@ its submodule. To pick up the changes in the parent, we have to go to the parent
 project and do a _git add_ and a _git commit_ on the _subdirectory
 of the submodule_
 
-# Example: Changing the _cpp_wilson_dslash_ submodule in chroma
+## Example: Changing the _cpp_wilson_dslash_ submodule in chroma
 
 We start off in the top _chroma_ directory. We go to the submodule:
 
