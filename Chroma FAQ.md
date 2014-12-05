@@ -408,7 +408,8 @@ and push the changes up to the repo.
 
 A13: Check out the <a href="http://git-scm.com">Git home page</a> and the references in their
 <a href="http://git-scm.com/documentation">documentation, including their online books</a>
-like <a href="http://progit.org/">ProGit</a>
+like <a href="http://progit.org/">ProGit</a>. There is documentation on
+[github.com](http://github.com] as well.
 
 ## Q14: Do I need to _git init_ to start working in a cloned repository??
 
