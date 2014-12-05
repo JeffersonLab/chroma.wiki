@@ -266,7 +266,6 @@ a write and then get an error of the sort:
     Writing objects: 100% (3/3), 291 bytes, done.
     Total 3 (delta 2), reused 0 (delta 0)
     error: insufficient permission for adding an object to repository database ./objects
->
     fatal: failed to write object
     error: unpack failed: unpack-objects abnormal exit
     To ssh://git.jlab.org/pub/lattice/usqcd/qdp++.git
