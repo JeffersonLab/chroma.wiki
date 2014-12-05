@@ -14,7 +14,7 @@ over some parallel architecture, such as MPI. So, you will also want
     git clone --recursive git@github.com:usqcd-software/qdpxx.git
     git clone --recursive git@github.com:usqcd-software/qmp.git
 
-The documentation for QDP is 
+The links for [QDP](http://usqcd-software.github.io/qdpxx/) and [QMP](http://usqcd-software.github.io/qmp/) have information about those packages.
 
 ## Is GIT installed on the JLab QCD Interactive Nodes?
 
@@ -97,7 +97,7 @@ Let us take things in turn:
 A 'remote' in git, is basically an alias for a(n) URL to a repository.
 One can add one of these to an existing repository by using the command
 
-     _git remote add remote_name remote_url_
+     git remote add remote_name remote_url
 
 Typically the source of the first clone is kept as _origin_. 
 So, for example, to add the repo of person X (bjoo) from the previous example
