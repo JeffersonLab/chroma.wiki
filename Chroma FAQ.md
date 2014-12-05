@@ -67,10 +67,10 @@ If you don't yet have a working directory. You can clone the repo of person X
 Let us assume for the sake of argument that person X is user _bjoo_
 who has a chroma repository in
 	    _/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma_
-in his home directory on _qcd7ni01_ and that this directory is _readable_ by members of the _lattice_ group.
+in his home directory on _qcd12kmi_ and that this directory is _readable_ by members of the _lattice_ group.
 
 Let us also assume that user Y is called _fred_ and that he is also a
-member of the group _lattice_ on qcd7ni01. Then on _qcd7ni01_ (or
+member of the group _lattice_ on qcd12kmi. Then on _qcd12kmi_ (or
 _qcd7ni02_) user fred can access the directory. In particular he can
 _clone_ from there using
 
@@ -80,7 +80,7 @@ locally.
 
 Cloning remotely (eg to a laptop) on the same network may need access via SSH. Passwords may or may not be needed depending on whether person Y is using an agent with a suitable key:
 
-    git clone ssh://qcd7ni01/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma
+    git clone ssh://qcd12kmi/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma
 
 For offsite access one may need to set up a SSH tunnel and clone through that
 
@@ -103,7 +103,7 @@ Typically the source of the first clone is kept as _origin_.
 So, for example, to add the repo of person X (bjoo) from the previous example
 as a remote in his/her own repo, person Y can do
 
-    git remote add bjoo-ssh ssh://qcd7ni01/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma
+    git remote add bjoo-ssh ssh://qcd12kmi/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma
 
 One can see it the addition was successful, by typing _git remote_
 
@@ -114,8 +114,8 @@ One can see it the addition was successful, by typing _git remote_
 one can observe that there is now a remote called _bjoo-ssh_ there. One can get more details by adding the _-v_ flag to the _git remote_ command.
 
     bjoo@bertie:~/chroma$ git remote -v
-    bjoo-ssh	ssh://qcd7ni01/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma (fetch)
-    bjoo-ssh	ssh://qcd7ni01/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma (push)
+    bjoo-ssh	ssh://qcd12kmi/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma (fetch)
+    bjoo-ssh	ssh://qcd12kmi/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma (push)
     origin	git@github.com:JeffersonLab/chroma.git (fetch) 
     origin	git@github.com:JeffersonLab/chroma.git (push) 
 
@@ -143,9 +143,9 @@ This means: merge the branch _fromBalint_ onto my current branch. Assuming that 
 
 NB: One does not need to split off a new branch to pull changes into. One can pull it directly into one's current copy. A pull is a _git fetch_ followed by a _git merge_. One can execute these steps separately if one is unsure that the merge will go smoothly.
 
-## Q5: How do I move things between my laptop and qcd7ni01?
+## Q5: How do I move things between my laptop and qcd12kmi?
 
-A5: This question is essentially addressed in Q4, with person X being the remote repository on qcd7ni01 and person Y being the repository on the laptop
+A5: This question is essentially addressed in Q4, with person X being the remote repository on qcd12kmi and person Y being the repository on the laptop
 
 ## Q6: Can I have more than 1 remote?
 
@@ -166,29 +166,29 @@ Let us address these in turn:
 
 ## A7-1: Push to a new branch
 
-Assume I am working on my laptop and want to push onto _qcd7ni01_ where my repository is at _/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma_. On my laptop I am in my _master_ branch and have committed my changes, and my local laptop repository is clean.
+Assume I am working on my laptop and want to push onto _qcd12kmi_ where my repository is at _/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma_. On my laptop I am in my _master_ branch and have committed my changes, and my local laptop repository is clean.
 
-If I have not yet, I should set up a remote to the _qcd7ni01_ repo:
+If I have not yet, I should set up a remote to the _qcd12kmi_ repo:
 
-    git remote add qcd7ni01 ssh://qcd7ni01/Devel/QCD/jlab/standard-chroma-build/chroma/chroma
+    git remote add qcd12kmi ssh://qcd12kmi/Devel/QCD/jlab/standard-chroma-build/chroma/chroma
 
-(NB: I assume I can reach qcd7ni01 via SSH. From offsite, I need to use a tunnel. Likewise, the path starts from my homedirectory because it is my account)
+(NB: I assume I can reach qcd12kmi via SSH. From offsite, I need to use a tunnel. Likewise, the path starts from my homedirectory because it is my account)
 Once the remote is set up I can push to a new branch on it:
 
-    git push qcd7ni01 master:upstream
+    git push qcd12kmi master:upstream
 
-This will push my _master_ branch, to a branch called _upstream_ on the _qcd7ni01_ remote. I know there is no upstream branch there, so this should create one.
+This will push my _master_ branch, to a branch called _upstream_ on the _qcd12kmi_ remote. I know there is no upstream branch there, so this should create one.
 
-Then on the _qcd7ni01_ machine I can get the changes by merging the 
+Then on the _qcd12kmi_ machine I can get the changes by merging the 
 _upstream_ branch with my master.
 
-    qcd7ni01$ cd Devel/QCD/jlab-standard-chroma-build/chroma/chroma
-    qcd7ni01$ git merge upstream
+    qcd12kmi$ cd Devel/QCD/jlab-standard-chroma-build/chroma/chroma
+    qcd12kmi$ git merge upstream
 
 The complexity of the merge depends on how much my laptop diverged from 
-the qcd7ni01 repo. It may be a simple case of a _fast forward_
+the qcd12kmi repo. It may be a simple case of a _fast forward_
 merge - where I have just linearly continued on my laptop from the last 
-commit on qcd7ni01, and there are no conflicts. This is the best situation
+commit on qcd12kmi, and there are no conflicts. This is the best situation
 
 ## A7-2: How about writing to github repos?
 
