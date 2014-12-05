@@ -53,7 +53,7 @@ In this sense, _tracking_ means that when you do
 
 git should automatically try to pull its updates from the _devel_ branch. The same should be true for _git push_
 
-# Q4: I am working with person X. S/He's made changes in his repository. I can access his/her repository. How do I get his/her changes?
+## Q4: I am working with person X. S/He's made changes in his repository. I can access his/her repository. How do I get his/her changes?
 
 A: The best way to do this is probably to create a branch in your own
 code, pull the changes into that branch, and perform a merge with your
@@ -84,7 +84,7 @@ Cloning remotely (eg to a laptop) on the same network may need access via SSH. P
 
 For offsite access one may need to set up a SSH tunnel and clone through that
 
-# A4-2: Using remotes and git pull
+## A4-2: Using remotes and git pull
 
 If user Person Y (fred) already has a working directory on his machine, and just wants to pull in changes from Person X (bjoo). That can be done in the following steps:
 
@@ -143,15 +143,15 @@ This means: merge the branch _fromBalint_ onto my current branch. Assuming that 
 
 NB: One does not need to split off a new branch to pull changes into. One can pull it directly into one's current copy. A pull is a _git fetch_ followed by a _git merge_. One can execute these steps separately if one is unsure that the merge will go smoothly.
 
-# Q5: How do I move things between my laptop and qcd7ni01?
+## Q5: How do I move things between my laptop and qcd7ni01?
 
 A5: This question is essentially addressed in Q4, with person X being the remote repository on qcd7ni01 and person Y being the repository on the laptop
 
-# Q6: Can I have more than 1 remote?
+## Q6: Can I have more than 1 remote?
 
 A6: Yes. For example if you want to work in a group of say 3 people, each of the three can add remotes for each others repos to pull from. Alternatively a single repo can be set up to which all 3 have write access.
 
-# Q7: How do I write to remote repositories?
+## Q7: How do I write to remote repositories?
 
 A7  : To write to a repository you need to have SSH access to the machine, and local file access permissions to the repository area. If this situation is satisfied you should be able to move your changes to the remote repository using the command
 
