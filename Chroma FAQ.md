@@ -507,12 +507,11 @@ First and foremost find the commit id of when you last pulled:
        added pt colorvec
 
 
-## Using _gitweb_
+## Using _github_
 
 You can now see what has changed in the remote branch since this
 date/log message combination by looking online at
 [Chroma](https://github.com/JeffersonLab/chroma/)
-Scroll
 
 ## Using git fetch
 
