@@ -159,12 +159,12 @@ A7  : To write to a repository you need to have SSH access to the machine, and l
 
 However, _one should have a care:_ pushing onto a repository which has a checked out working directory may not update that working directory (unless appropriate hooks are set up) and this can cause confusion. _It will look to the pusher that the push succeeded, but this will not be reflected on the state of files for the local user._ This situation can be circumvented in two ways:
 
-* If working with a collaborator: push to a new branch. Then the local user can merge those into his working branch</li>
+* If working with a collaborator: push to a new branch. Then the local user can merge those into his working branch
 * Push to a bare repository. Most server based repositories should be bare. The repositories on _git.jlab.org/pub/lattice/usqcd_ are bare repositories.
 
 Let us address these in turn:
 
-. A7-1: Push to a new branch
+## A7-1: Push to a new branch
 
 Assume I am working on my laptop and want to push onto _qcd7ni01_ where my repository is at _/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma_. On my laptop I am in my _master_ branch and have committed my changes, and my local laptop repository is clean.
 
