@@ -74,7 +74,7 @@ member of the group _lattice_ on qcd7ni01. Then on _qcd7ni01_ (or
 _qcd7ni02_) user fred can access the directory. In particular he can
 _clone_ from there using
 
->		git clone file:///home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma_
+    git clone file:///home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma_
 
 locally.
 
@@ -240,7 +240,7 @@ This should create a directory called _chroma.git_ which can then be cloned, pus
 If you'd like to share a project, especially one where you want others to push to it may be a good idea
 to make a shared clone of it, and then re-clone that and work from there.
 
-. Q9: Help! I got the message: "remote end hung up unexpectedly" Now what?
+## Q9: Help! I got the message: "remote end hung up unexpectedly" Now what?
 
 A-9: Typically this error message is the result of trying to do something that is not 
 permitted (e.g. pushing onto a repo via the _git://_ protocol, or not having
