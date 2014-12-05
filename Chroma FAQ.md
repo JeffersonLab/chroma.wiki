@@ -1,10 +1,10 @@
 ## How Do I clone the master version of the repository?
 
-A1: Typically you can clone software module module with the command:
+A1: Typically you can clone software modules like chroma with the command:
 
     git clone --recursive git@github.com:JeffersonLab/chroma.git
 
-This should create a working directory called project in your current
+This should create a working directory called _chroma_ in your current
 directory. This project directory contains a fully fledged clone of
 the directory on the github.com server, with all the history etc.
 
