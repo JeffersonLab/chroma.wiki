@@ -2,7 +2,7 @@
 
 A1: Typically you can clone software module module with the command:
 
-> git clone --recursive git@github.com:JeffersonLab/chroma.git
+    git clone --recursive git@github.com:JeffersonLab/chroma.git
 
 This should create a working directory called project in your current
 directory. This project directory contains a fully fledged clone of
@@ -24,32 +24,32 @@ A2: Yes. It is in /usr/bin/git on both qcd12kmi and qcdgpu. Be aware that other 
 
 A3: You should clone the repository as normal:
 
-> git clone --recursive git@github.com:JeffersonLab/chroma.git
-> cd chroma
+    git clone --recursive git@github.com:JeffersonLab/chroma.git
+    cd chroma
 
 The development branch is called _remotes/origin/devel_
 
 To switch to this branch, the best way is to create a local branch
 _tracks_ this development branch. You can do this with the command:
 
-> git checkout --track -b devel remotes/origin/devel 
+    git checkout --track -b devel remotes/origin/devel 
 
 Git will create a local branch called _devel_ which tracks the remote
 branch _remotes/origin/devel_. It will also switch you over to that
 branch. You can check this by typing
 
-> git branch
+    git branch
 
 And _git_ should respond with:
 
 >* devel
-> master
+    master
 
 to indicate you are now on the _devel_ branch.
 
 In this sense, _tracking_ means that when you do 
 
-> git pull
+    git pull
 
 git should automatically try to pull its updates from the _devel_ branch. The same should be true for _git push_
 
@@ -80,7 +80,7 @@ locally.
 
 Cloning remotely (eg to a laptop) on the same network may need access via SSH. Passwords may or may not be needed depending on whether person Y is using an agent with a suitable key:
 
-> git clone ssh://qcd7ni01/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma
+    git clone ssh://qcd7ni01/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma
 
 For offsite access one may need to set up a SSH tunnel and clone through that
 
@@ -97,49 +97,49 @@ Let us take things in turn:
 A 'remote' in git, is basically an alias for a(n) URL to a repository.
 One can add one of these to an existing repository by using the command
 
->  _git remote add remote_name remote_url_
+     _git remote add remote_name remote_url_
 
 Typically the source of the first clone is kept as _origin_. 
 So, for example, to add the repo of person X (bjoo) from the previous example
 as a remote in his/her own repo, person Y can do
 
-> git remote add bjoo-ssh ssh://qcd7ni01/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma
+    git remote add bjoo-ssh ssh://qcd7ni01/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma
 
 One can see it the addition was successful, by typing _git remote_
 
-> bjoo@bertie:~/chroma$ git remote
-> bjoo-ssh
-> origin
+    bjoo@bertie:~/chroma$ git remote
+    bjoo-ssh
+    origin
 
 one can observe that there is now a remote called _bjoo-ssh_ there. One can get more details by adding the _-v_ flag to the _git remote_ command.
 
-> bjoo@bertie:~/chroma$ git remote -v
-> bjoo-ssh	ssh://qcd7ni01/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma (fetch)
-> bjoo-ssh	ssh://qcd7ni01/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma (push)
-> origin	git://git.jlab.org/pub/lattice/usqcd/chroma.git (fetch)
-> origin	git://git.jlab.org/pub/lattice/usqcd/chroma.git (push)
+    bjoo@bertie:~/chroma$ git remote -v
+    bjoo-ssh	ssh://qcd7ni01/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma (fetch)
+    bjoo-ssh	ssh://qcd7ni01/home/bjoo/Devel/QCD/jlab-standard-chroma-build/chroma/chroma (push)
+    origin	git://git.jlab.org/pub/lattice/usqcd/chroma.git (fetch)
+    origin	git://git.jlab.org/pub/lattice/usqcd/chroma.git (push)
 
 Now that we have a remote, we can pull or fetch updates from it. To avoid
 making mistakes it may be a good idea to pull or fetch onto a different branch. We can create and switch to the new branch with:
 
-> git branch fromBalint
-> git checkout fromBalint
+    git branch fromBalint
+    git checkout fromBalint
 
 Now we can pull in the changes from the remote
 
-> git pull bjoo-ssh
+    git pull bjoo-ssh
 
 Now we can merge the changes into our own master branch. First we switch back to our master branch (or whichever branch we were working on):
 
-> git checkout master 
+    git checkout master 
 
 (use the appropriate branchname instead of _master_ here if originally you were not working on the master branch). Now we perform the merge:
 
-> git merge fromBalint
+    git merge fromBalint
 
 This means: merge the branch _fromBalint_ onto my current branch. Assuming that the merge is successful, or that any conflicts are suitably resolved, one can delete the branch that the changes were pulled into. It no longer serves a purpose:
 
-> git branch -d fromBalint
+    git branch -d fromBalint
 
 NB: One does not need to split off a new branch to pull changes into. One can pull it directly into one's current copy. A pull is a _git fetch_ followed by a _git merge_. One can execute these steps separately if one is unsure that the merge will go smoothly.
 
@@ -155,7 +155,7 @@ A6: Yes. For example if you want to work in a group of say 3 people, each of the
 
 A7  : To write to a repository you need to have SSH access to the machine, and local file access permissions to the repository area. If this situation is satisfied you should be able to move your changes to the remote repository using the command
 
-> git push
+    git push
 
 However, _one should have a care:_ pushing onto a repository which has a checked out working directory may not update that working directory (unless appropriate hooks are set up) and this can cause confusion. _It will look to the pusher that the push succeeded, but this will not be reflected on the state of files for the local user._ This situation can be circumvented in two ways:
 
@@ -170,20 +170,20 @@ Assume I am working on my laptop and want to push onto _qcd7ni01_ where my repos
 
 If I have not yet, I should set up a remote to the _qcd7ni01_ repo:
 
-> git remote add qcd7ni01 ssh://qcd7ni01/Devel/QCD/jlab/standard-chroma-build/chroma/chroma
+    git remote add qcd7ni01 ssh://qcd7ni01/Devel/QCD/jlab/standard-chroma-build/chroma/chroma
 
 (NB: I assume I can reach qcd7ni01 via SSH. From offsite, I need to use a tunnel. Likewise, the path starts from my homedirectory because it is my account)
 Once the remote is set up I can push to a new branch on it:
 
-> git push qcd7ni01 master:upstream
+    git push qcd7ni01 master:upstream
 
 This will push my _master_ branch, to a branch called _upstream_ on the _qcd7ni01_ remote. I know there is no upstream branch there, so this should create one.
 
 Then on the _qcd7ni01_ machine I can get the changes by merging the 
 _upstream_ branch with my master.
 
-> qcd7ni01$ cd Devel/QCD/jlab-standard-chroma-build/chroma/chroma
-> qcd7ni01$ git merge upstream
+    qcd7ni01$ cd Devel/QCD/jlab-standard-chroma-build/chroma/chroma
+    qcd7ni01$ git merge upstream
 
 The complexity of the merge depends on how much my laptop diverged from 
 the qcd7ni01 repo. It may be a simple case of a _fast forward_
@@ -219,7 +219,7 @@ A-8: A bare repository is the part of your repository that lives in the _.git_ s
 
 By convention, a bare repository ends in the file extension _.git_. Hence remote repositories, which are usually bare repositories end in the extension _.git_ for example
 
-> git://git.jlab.org/pub/lattice/usqcd/qdp++.git
+    git://git.jlab.org/pub/lattice/usqcd/qdp++.git
 
 For reasons of consistency it is generally not a good idea to push into the checked out branch of a not-bare repository. One would update its .git subdirectory,
 but not necessarily the working files and this can lead to confusion. 
@@ -229,11 +229,11 @@ bare repositories
 
 To extract a bare repository from a non-bare repository is straightforward. Assume I am in a working repository of chroma. I want to extract the bare repository. I come up out of the chroma directory:
 
-> cd .. 
+    cd .. 
 
 so the working directory _chroma_ is now a subdirectory. I can then clone it with the _--bare_ option:
 
-> git clone --bare chroma
+    git clone --bare chroma
 
 This should create a directory called _chroma.git_ which can then be cloned, pushed to, pulled from etc as normal.
 
@@ -248,7 +248,7 @@ write access to a directory during a push with the _ssh://_ protocol.
 
 Check the remote you are trying to push to. You can use the command:
 
-> git remote status -v
+    git remote status -v
 
 If you do not give a remote to _git push_ it will try to push to
 either _origin_ or, if you are on a tracking branch, it will try to push
@@ -261,17 +261,17 @@ you need to add a remote via the _SSH protocol_ (URLs starting with _ssh://_).
 If you are trying to push via the _SSH protocol_ and seem to get halfway through
 a write and then get an error of the sort:
 
-> Delta compression using up to 8 threads.
-> Compressing objects: 100% (3/3), done.
-> Writing objects: 100% (3/3), 291 bytes, done.
-> Total 3 (delta 2), reused 0 (delta 0)
-> error: insufficient permission for adding an object to repository database ./objects
+    Delta compression using up to 8 threads.
+    Compressing objects: 100% (3/3), done.
+    Writing objects: 100% (3/3), 291 bytes, done.
+    Total 3 (delta 2), reused 0 (delta 0)
+    error: insufficient permission for adding an object to repository database ./objects
 >
-> fatal: failed to write object
-> error: unpack failed: unpack-objects abnormal exit
-> To ssh://git.jlab.org/pub/lattice/usqcd/qdp++.git
->  ! [remote rejected] master -> master (n/a (unpacker error))
-> error: failed to push some refs to 'ssh://git.jlab.org/pub/lattice/usqcd/qdp++.git'
+    fatal: failed to write object
+    error: unpack failed: unpack-objects abnormal exit
+    To ssh://git.jlab.org/pub/lattice/usqcd/qdp++.git
+     ! [remote rejected] master -> master (n/a (unpacker error))
+    error: failed to push some refs to 'ssh://git.jlab.org/pub/lattice/usqcd/qdp++.git'
 
 this means that you have access to the remote, but some local file
 (eg: group write) permission is messed up. This should be rare. If
@@ -285,23 +285,23 @@ A 10: A merge may fail due to conflicts. These need to be resolved You will be a
 and &gt;&gt;&gt;&gt;&gt; symbols) like in CVS, SVN etc. Simply keep the correct
 branch of code. Once you've done editing the files you'll need to do a 
 
-> git add
+    git add
 
 on the modified files, and once all the merges are done, you will need
 to do a
 
-> git commit
+    git commit
 
 or alternatively you may be able to get away with one big
 
-> git commit -a 
+    git commit -a 
 
 The files which do not conflict get added into the _GIT Staging
 Area_, but won't be committed (until your final commit). If you
 get confused and want to go back to the state prior to starting the
 merge you should be able to do that with the command
 
-> git reset --hard
+    git reset --hard
 
 which should blow away the staging area and all the conflicting files. At this
 point you can try again...
@@ -341,7 +341,7 @@ is checked out. It is not really expected that you should change them.
 If you need to change a submodule, first of all you have to change them from headless
 repo to a checked out repo. You can do this with the command (in the submodule directory):
 
-> git checkout master
+    git checkout master
 
 which will check out the _master_ branch of the submodule. You can make
 edits, commmits and pushes in the submodule directory now. When finished, do a
@@ -358,34 +358,34 @@ of the submodule_
 
 We start off in the top _chroma_ directory. We go to the submodule:
 
-> cd other_libs/cpp_wilson_dslash_
+    cd other_libs/cpp_wilson_dslash_
 
 At this point _cpp_wilson_dslash_ is headless. It is at the last version
 which we recorded in the superproject. Let us get the _master_ branch, pull
 down any updates, work, commit and push etc:
 
-> git checkout master
-> git pull
+    git checkout master
+    git pull
 
 where the second line consulted the canonical _origin_ repo for 
 any updates before our own edits. We now edit the file and finish with a
 commit and a push
 
-> git commit -a -m "Updated submodule"
-> git push
+    git commit -a -m "Updated submodule"
+    git push
 
 We can now go back up to the superproject (chroma) dir:
 
-> cd ../..
+    cd ../..
 
 We can see that our submodules are now out of sync by looking at
 the output of _git submodule status_:
 
-> git submodule status
->  ee28205d665fefbdc36b38174b4c023870baa972 other_libs/cg-dwf (chroma3-30-4)
-> +048828c508d48bfeed8617c7fe0d803b784da0c4 other_libs/cpp_wilson_dslash (chroma3-36-1-2-g048828c)
->  3b87aa5c7ab0becb23807b3beb67a7f94bd2edcf other_libs/qdp-lapack (chroma3-36-1-4-g3b87aa5)
->  bbebb315b3a84c1b78da34ac208028bcd1813abf other_libs/sse_wilson_dslash (chroma3-36-1-1-gbbebb31)
+    git submodule status
+     ee28205d665fefbdc36b38174b4c023870baa972 other_libs/cg-dwf (chroma3-30-4)
+    +048828c508d48bfeed8617c7fe0d803b784da0c4 other_libs/cpp_wilson_dslash (chroma3-36-1-2-g048828c)
+     3b87aa5c7ab0becb23807b3beb67a7f94bd2edcf other_libs/qdp-lapack (chroma3-36-1-4-g3b87aa5)
+     bbebb315b3a84c1b78da34ac208028bcd1813abf other_libs/sse_wilson_dslash (chroma3-36-1-1-gbbebb31)
 
 observe the "+" sign in front of the second line corresponding to _cpp_wilson_dslash_. It means
 that the source in the submodule subdirectory is ahead of what is recorded in the _chroma_ repo.
@@ -393,15 +393,15 @@ This should be because, we've made changes to the submodule (inlcuding pulling i
 
 To tell chroma to use the new updated version, we need to 
 
-> bjoo@bertie:~/chroma$ git add other_libs/cpp_wilson_dslash
-> bjoo@bertie:~/chroma$ git commit -m "Updated cpp_wilson_dslash"
+    bjoo@bertie:~/chroma$ git add other_libs/cpp_wilson_dslash
+    bjoo@bertie:~/chroma$ git commit -m "Updated cpp_wilson_dslash"
 
 Now if we type _git submodule status_ we get:
 
-> ee28205d665fefbdc36b38174b4c023870baa972 other_libs/cg-dwf (chroma3-30-4)
-> 048828c508d48bfeed8617c7fe0d803b784da0c4 other_libs/cpp_wilson_dslash (chroma3-36-1-2-g048828c)
-> 3b87aa5c7ab0becb23807b3beb67a7f94bd2edcf other_libs/qdp-lapack (chroma3-36-1-4-g3b87aa5)
-> bbebb315b3a84c1b78da34ac208028bcd1813abf other_libs/sse_wilson_dslash (chroma3-36-1-1-gbbebb31)
+    ee28205d665fefbdc36b38174b4c023870baa972 other_libs/cg-dwf (chroma3-30-4)
+    048828c508d48bfeed8617c7fe0d803b784da0c4 other_libs/cpp_wilson_dslash (chroma3-36-1-2-g048828c)
+    3b87aa5c7ab0becb23807b3beb67a7f94bd2edcf other_libs/qdp-lapack (chroma3-36-1-4-g3b87aa5)
+    bbebb315b3a84c1b78da34ac208028bcd1813abf other_libs/sse_wilson_dslash (chroma3-36-1-1-gbbebb31)
 
 and we see that the "+" sign is gone. At this point, if we are committers, we can do a _git push_
 and push the changes up to the repo.
@@ -426,7 +426,7 @@ a git repository in existence.
 
 A15: There are various ways of inspecting your history. You can always type
 
-> git status
+    git status
 
 this is a useful command that can give you a lot of information. For example
 on a _tracking branch_ it will tell you if you are ahead of the branch
@@ -434,11 +434,11 @@ which you are tracking. The _master_ branch of a clone is always
 a tracking branch. So if you make a commit in the _master_ branch
 and type _git status_ you should get back something like:
 
-> git status
-> On branch master
-> Your branch is ahead of 'origin/master' by 1 commit.
+    git status
+    On branch master
+    Your branch is ahead of 'origin/master' by 1 commit.
 >
-> nothing to commit (working directory clean)
+    nothing to commit (working directory clean)
 
 so you know you've advaced by one commit since your
 last update (pull) of your master branch. To find out
@@ -448,7 +448,7 @@ you are tracking a branch called _remotes/origin/master_
 branch. When you've done your last pull, the state of the _origin/master_
 was recorded locally. You can list the log since that pull with
 
-> git log remotes/origin/master..
+    git log remotes/origin/master..
 
 and only the log entries since your last pull will be shown.
 The _.._ notation should really be _from..to_
@@ -459,12 +459,12 @@ _to_ is the current state.
 Note that all your commits are tagged by a SHA key. Your commit
 log will show these:
 
-> bjoo@bertie:~/chroma$ git log origin/devel..devel
-> commit ae2eb37a5844836ae8fa084c1c17a828495fbdb3
-> Author: Balint Joo &lt;bjoo@jlab.org&gt;
-> Date:   Mon Nov 30 14:37:18 2009 -0500
+    bjoo@bertie:~/chroma$ git log origin/devel..devel
+    commit ae2eb37a5844836ae8fa084c1c17a828495fbdb3
+    Author: Balint Joo &lt;bjoo@jlab.org&gt;
+    Date:   Mon Nov 30 14:37:18 2009 -0500
 
-> Updated cpp_wilson_dslash
+    Updated cpp_wilson_dslash
 
 The long string of numbers: _ae2eb37a5844836ae8fa084c1c17a828495fbdb3_
 is the commit ID. Unlike CVS and SVN, the commit is not per file, but labels
@@ -481,7 +481,7 @@ Also, there are many _git browsers_ that let you look at the
 _git repository and its history_. One such viewer is 
 called _gitk_ and it comes as part of git. To run it, type
 
-> gitk
+    gitk
 
 in your working directory.
 
@@ -498,16 +498,16 @@ you need to find the commit ID of the commit you've last pulled.  Then
 you can correlate this with the history in the remote repository in several ways.
 First and foremost find the commit id of when you last pulled:
 
-> git log -1 origin/master
+    git log -1 origin/master
 
 (if you are working in the master branch). You'll get something like this:
 
 >
-> commit 2d9c6d05d999006a178b6d0f9a52fab6ab40cb30
-> Author: ...
-> Date: Wed Nov 25 13:26:50 2009 -0500
+    commit 2d9c6d05d999006a178b6d0f9a52fab6ab40cb30
+    Author: ...
+    Date: Wed Nov 25 13:26:50 2009 -0500
 >
->    added pt colorvec
+       added pt colorvec
 >
 
 . Using _gitweb_
@@ -529,7 +529,7 @@ _git.jlab.org_ server.
 
 An alternative method is to use the
 
-> git fetch
+    git fetch
 
 command. If you are on the _master_ branch, this will
 update the local _origin/master_ branch, but unlike the
@@ -538,10 +538,10 @@ branch onto your _master_ branch. The differences will
 appear in terms of changed (but not yet committed) files (modified/added)
 when you check_
 
-> git status
+    git status
 
 you can of course also inspect these with any good local repository 
 browsing tool such as _gitweb_. If you don't want to merge 
 these changes, you can blow them away with
 
-> git reset --hard
+    git reset --hard
