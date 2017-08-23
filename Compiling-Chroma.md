@@ -17,10 +17,15 @@ and used in the module can be different. In that case, one needs to
 update the files that are shipped with the module. It has proven helpful
 to run the following commands (Bash shell) before running `configure`:
 
-    if [[ -f .gitmodules ]]; then
-        git submodule foreach autoreconf -f
-    fi
-    autoreconf -f
+```bash
+for configure_ac in $(find . -name configure.ac | sort | tac); do
+    pushd "${configure_ac%/*}"
+    autoreconf -fiv
+    popd
+done
+```
+
+The `tac` is needed such that one goes bottom-up because `configure` goes into the subdirectories automatically and would then stumble across things that are not cleaned up.
 
 ### Static Linkage
 
